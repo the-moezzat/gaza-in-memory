@@ -5,7 +5,7 @@
   "devDependencies": {
     "@repo/env": "workspace:*",
     "@repo/typescript-config": "workspace:*",
-    "next": "15.0.3"
+    "next": "15.0.7"
   },
   "dependencies": {
     "@logtail/next": "^0.1.5",
